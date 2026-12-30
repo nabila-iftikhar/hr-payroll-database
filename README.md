@@ -1,6 +1,6 @@
-# HR & Payroll Database
+# Enterprise HR & Payroll Automation System
 
-A MySQL database for a small company's HR and monthly payroll: departments,
+An enterprise HR and payroll automation system in MySQL: departments,
 employees, daily attendance and salary payments, with reporting queries a
 manager or finance team actually asks for.
 
