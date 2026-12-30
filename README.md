@@ -1,4 +1,4 @@
-# HR & Payroll Database — Level 4 (Intermediate-Advanced)
+# HR & Payroll Database
 
 A MySQL database for a small company's HR and monthly payroll: departments,
 employees, daily attendance and salary payments, with reporting queries a
@@ -27,6 +27,8 @@ manager or finance team actually asks for.
 ## Tools
 MySQL · SQL · XAMPP
 
-*Part of my 5-project Database & Data Analyst ladder: Level 1 Excel Dashboard →
-Level 2 SQL Data Cleaning → Level 3 Student Database → **Level 4 HR & Payroll**
-→ Level 5 E-commerce Data Analysis.*
+
+## Files in this repository
+
+- [`schema.sql`](https://github.com/nabila-iftikhar/hr-payroll-database/blob/main/schema.sql) — database schema + sample data
+- [`queries.sql`](https://github.com/nabila-iftikhar/hr-payroll-database/blob/main/queries.sql) — payroll reporting queries
